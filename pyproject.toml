@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_lazauk-hackster-aiagenticprotocols"
+version = "0.1.0"
+description = "MCP Server for Home Automation - Part of AI Agentic Protocols Learning Series"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "LazaUK", email = "laza@hackster.io"}
+]
+keywords = ["mcp", "model-context-protocol", "home-automation", "ai", "agents"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Home Automation",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "gradio>=4.0.0",
+    "openai>=1.0.0",
+    "openai-agents>=0.1.0",
+    "azure-identity>=1.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/LazaUK/Hackster-AIAgenticProtocols--MCP-A2A-ACP"
+Repository = "https://github.com/LazaUK/Hackster-AIAgenticProtocols--MCP-A2A-ACP"
+Issues = "https://github.com/LazaUK/Hackster-AIAgenticProtocols--MCP-A2A-ACP/issues"
+
+[project.scripts]
+iflow-mcp_lazauk-hackster-aiagenticprotocols = "iflow_mcp_lazauk_hackster_aiagenticprotocols:main"
+
+[tool.setuptools]
+py-modules = ["MCPServer_HomeAutomation"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["*"]
+exclude = ["tests*", "docs*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.md", "*.txt", "*.json", "*.yml", "*.yaml"]

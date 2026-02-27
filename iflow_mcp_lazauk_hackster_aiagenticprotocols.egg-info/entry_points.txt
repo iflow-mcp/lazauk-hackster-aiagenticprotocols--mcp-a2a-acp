@@ -1,0 +1,2 @@
+[console_scripts]
+iflow-mcp_lazauk-hackster-aiagenticprotocols = iflow_mcp_lazauk_hackster_aiagenticprotocols:main

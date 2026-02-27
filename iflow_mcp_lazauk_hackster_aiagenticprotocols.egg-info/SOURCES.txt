@@ -1,0 +1,11 @@
+LICENSE
+MCPServer_HomeAutomation.py
+README.md
+pyproject.toml
+iflow_mcp_lazauk_hackster_aiagenticprotocols/__init__.py
+iflow_mcp_lazauk_hackster_aiagenticprotocols.egg-info/PKG-INFO
+iflow_mcp_lazauk_hackster_aiagenticprotocols.egg-info/SOURCES.txt
+iflow_mcp_lazauk_hackster_aiagenticprotocols.egg-info/dependency_links.txt
+iflow_mcp_lazauk_hackster_aiagenticprotocols.egg-info/entry_points.txt
+iflow_mcp_lazauk_hackster_aiagenticprotocols.egg-info/requires.txt
+iflow_mcp_lazauk_hackster_aiagenticprotocols.egg-info/top_level.txt

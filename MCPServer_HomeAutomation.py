@@ -185,4 +185,8 @@ def home_status_prompt() -> str:
 Make the report conversational and helpful, as if you're a smart home assistant."""
 
 if __name__ == "__main__":
+    main()
+
+def main():
+    """Main entry point for the MCP server"""
     mcp.run()
